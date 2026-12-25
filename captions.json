@@ -1,0 +1,30 @@
+{
+  "words": "audio/words.json",
+  "script": "narration.txt",
+  "keys": [
+    "HATI",
+    "BOHONG",
+    "SATE",
+    "UTANGMU",
+    "MATEMATIKAKU",
+    "NGERTI",
+    "KUCINGKU",
+    "LAPAR",
+    "NAKSIR",
+    "CANTIK",
+    "NENGOK",
+    "HILANG",
+    "KERINGETAN",
+    "SUKA",
+    "PANIK",
+    "BERANI",
+    "MALU",
+    "BERISIK",
+    "DEKET"
+  ],
+  "y": 1240,
+  "size": 160,
+  "chunk": 3,
+  "safe": 0.15,
+  "font": "Bangers"
+}

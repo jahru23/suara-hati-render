@@ -1,0 +1,193 @@
+{
+  "title": "Suara Hati",
+  "fps": 30,
+  "duration": 53.46,
+  "chapters": [
+    {
+      "f": 1,
+      "title": "Kota Suara Hati"
+    },
+    {
+      "f": 141,
+      "title": "Tukang Sate Jujur"
+    },
+    {
+      "f": 338,
+      "title": "Guru Matematika"
+    },
+    {
+      "f": 575,
+      "title": "Kucing Lapar"
+    },
+    {
+      "f": 723,
+      "title": "Naksir Teman Sekelas"
+    },
+    {
+      "f": 1059,
+      "title": "Duduk Sebelahan"
+    },
+    {
+      "f": 1244,
+      "title": "Suara Hatinya!"
+    },
+    {
+      "f": 1378,
+      "title": "Jadi Deket"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "f0": 1,
+      "f1": 99,
+      "vo": "Di kota ini, suara hati semua orang kedengeran keras banget.",
+      "action": "Aerial crane down into bustling town square with pulsing thought-wave rings popping above crowd.",
+      "cam": "Aerial crane down + subtle roll"
+    },
+    {
+      "id": "S02",
+      "f0": 100,
+      "f1": 140,
+      "vo": "Nggak ada yang bisa bohong.",
+      "action": "Narrator shrugs in foreground as floating comic megaphone pulses beside him.",
+      "cam": "Snap push-in"
+    },
+    {
+      "id": "S03",
+      "f0": 141,
+      "f1": 236,
+      "vo": "Tukang sate depan rumahku senyum-senyum bilang, silahkan mas.",
+      "action": "Tukang Sate grins warmly waving fans over smoking satay cart.",
+      "cam": "Whip in, medium push-in"
+    },
+    {
+      "id": "S04",
+      "f0": 237,
+      "f1": 337,
+      "vo": "Eh, suara hatinya teriak, utangmu kemarin aja belum dibayar.",
+      "action": "Red jagged megaphone bubble bursts with flying coin/Rp icons; Narrator recoils sweating.",
+      "cam": "Dutch tilt punch-in + shake"
+    },
+    {
+      "id": "S05",
+      "f0": 338,
+      "f1": 468,
+      "vo": "Guru matematikaku juga gitu. Mulutnya bilang, santai aja, nggak usah tegang.",
+      "action": "Pak Guru smiles calmly at chalkboard full of wild equations.",
+      "cam": "Whip in, medium tracking"
+    },
+    {
+      "id": "S06",
+      "f0": 469,
+      "f1": 574,
+      "vo": "Suara hatinya malah bilang, aku sendiri juga nggak ngerti soalnya.",
+      "action": "Giant '?' burst and temple sweat drops erupt above Pak Guru's head.",
+      "cam": "Tight zoom + Dutch roll"
+    },
+    {
+      "id": "S07",
+      "f0": 575,
+      "f1": 667,
+      "vo": "Kucingku lebih parah. Suara hatinya dari pagi cuma,",
+      "action": "Orange cat sits by empty fish bowl looking straight at Narrator.",
+      "cam": "Whip in, low close-up"
+    },
+    {
+      "id": "S08",
+      "f0": 668,
+      "f1": 722,
+      "vo": "lapar, lapar, lapar.",
+      "action": "Three rhythmic comic fish-bone / megaphone bursts pop on each 'lapar'.",
+      "cam": "Triple snap zoom pulse"
+    },
+    {
+      "id": "S09",
+      "f0": 723,
+      "f1": 815,
+      "vo": "Nah, masalahnya, aku lagi naksir temen sekelasku.",
+      "action": "Narrator peeks shyly from his desk toward Gebetan with floating pastel heart.",
+      "cam": "Over-shoulder push-in"
+    },
+    {
+      "id": "S10",
+      "f0": 816,
+      "f1": 914,
+      "vo": "Tiap dia lewat depan kelas, suara hatiku langsung heboh sendiri,",
+      "action": "Gebetan walks past classroom window in slow breeze; sparkles trail behind.",
+      "cam": "Side glide tracking"
+    },
+    {
+      "id": "S11",
+      "f0": 915,
+      "f1": 959,
+      "vo": "cantik banget hari ini!",
+      "action": "Explosion of pink hearts, speed lines, and glowing starburst behind Narrator.",
+      "cam": "Explosive FOV widen + tilt"
+    },
+    {
+      "id": "S12",
+      "f0": 960,
+      "f1": 1058,
+      "vo": "Satu kelas langsung nengok, aku pengen hilang rasanya.",
+      "action": "Entire class snaps heads toward Narrator; he sinks low behind desk sweating.",
+      "cam": "Whip pan across staring class"
+    },
+    {
+      "id": "S13",
+      "f0": 1059,
+      "f1": 1133,
+      "vo": "Besoknya dia duduk di sebelahku, aku udah keringetan.",
+      "action": "Gebetan sits at adjacent desk smiling; Narrator stiffens with triple sweat drops.",
+      "cam": "Tense close-up push-in"
+    },
+    {
+      "id": "S14",
+      "f0": 1134,
+      "f1": 1205,
+      "vo": "Suara hatiku teriak lagi, aku suka kamu!",
+      "action": "Giant pink heart shockwave erupts between them with heavy camera shake.",
+      "cam": "Dutch punch-in + shake"
+    },
+    {
+      "id": "S15",
+      "f0": 1206,
+      "f1": 1243,
+      "vo": "Aku panik parah,",
+      "action": "Narrator covers face wildly with radial panic lines.",
+      "cam": "Tight shaky close-up"
+    },
+    {
+      "id": "S16",
+      "f0": 1244,
+      "f1": 1321,
+      "vo": "tapi tiba-tiba suara hatinya juga kedengeran,",
+      "action": "Soft golden chime wave rings out around Gebetan as she blushes.",
+      "cam": "Slow dramatic pivot"
+    },
+    {
+      "id": "S17",
+      "f0": 1322,
+      "f1": 1377,
+      "vo": "akhirnya dia berani juga!",
+      "action": "Floating twin hearts pop brightly above Gebetan; Narrator peeks up shocked.",
+      "cam": "Warm push-in + glow"
+    },
+    {
+      "id": "S18",
+      "f0": 1378,
+      "f1": 1442,
+      "vo": "Sejak hari itu, aku gak malu lagi.",
+      "action": "Both walk happily out into sunny town square side by side.",
+      "cam": "Backward tracking shot"
+    },
+    {
+      "id": "S19",
+      "f0": 1443,
+      "f1": 1604,
+      "vo": "Di kota ini, jujur emang berisik, tapi ya gara-gara berisik itu, kami jadi deket.",
+      "action": "Full town cheers with flying hearts, musical notes, and confetti over finale.",
+      "cam": "Wide pull-back & final hold"
+    }
+  ]
+}
